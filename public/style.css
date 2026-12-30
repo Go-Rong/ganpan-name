@@ -1,0 +1,55 @@
+/* 밤 골목에 간판만 켜진 화면 */
+:root{color-scheme:dark;--night:#141d2e;--wall:#1e2a40;--edge:#34435f;--ink:#f4efe3;--soft:#aeb8c9;--lamp:#ffe9a8;--dark:#1b2333}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--night);color:var(--ink);font:16px/1.6 "Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all}
+header,main,footer{max-width:960px;margin:0 auto;padding-inline:20px}
+header{padding-block:14px}
+#home{display:inline-block;padding:8px 0;font:400 20px/1.3 "Do Hyeon",sans-serif;color:var(--soft);text-decoration:none}
+button{font:inherit;min-height:44px;padding:6px 16px;border-radius:6px;border:1px solid var(--edge);background:var(--wall);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--lamp)}
+:focus-visible{outline:3px solid #8fb4ea;outline-offset:3px}
+h1{font:400 clamp(28px,5vw,44px)/1.25 "Do Hyeon","Malgun Gothic",sans-serif;margin:16px 0 20px;text-wrap:balance}
+h2{font:400 24px/1.3 "Do Hyeon","Malgun Gothic",sans-serif;margin:0 0 12px}
+.board{display:flex;gap:12px;max-width:600px;padding:14px;background:var(--lamp);border-radius:8px;box-shadow:0 0 0 4px #0c1320,0 0 44px rgba(255,233,168,.28)}
+#name{flex:1;min-width:0;width:100%;height:72px;border:0;background:none;color:var(--dark);font:400 46px/1 "Do Hyeon","Malgun Gothic",sans-serif;text-align:center;padding:0}
+#name::placeholder{color:#8d7c49}
+.board button{background:var(--dark);color:#fff;border-color:var(--dark);font-weight:700;padding-inline:22px}
+#help{min-height:26px;margin:14px 0 0;color:var(--soft)}
+.found h1{font-size:20px;margin:4px 0 10px;color:var(--soft)}
+.found .board{max-width:400px;padding:8px}
+.found #name{height:48px;font-size:28px}
+.found #help:empty{display:none}
+#result:not(:empty){margin-top:36px}
+.count{font:400 clamp(34px,7vw,64px)/1.2 "Do Hyeon","Malgun Gothic",sans-serif;margin:0;text-wrap:balance}
+.count em{font-style:normal;color:var(--lamp)}
+.say{font-size:19px;margin:8px 0 0;max-width:36em}
+.street{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 18px;margin:30px 0 0;padding:26px 22px 30px;background:var(--wall);border-radius:8px}
+.street b{display:flex;align-items:center;justify-content:center;min-height:84px;padding:10px 12px;border-radius:5px;font-weight:400;font-size:27px;line-height:1.15;text-align:center;overflow-wrap:anywhere;box-shadow:0 5px 0 rgba(0,0,0,.35),0 0 26px rgba(255,240,200,.1)}
+.street span{display:block;margin-top:12px;text-align:center;font-size:14px;color:var(--soft)}
+.s0{background:#f6f1e4;color:#a02622;font-family:"Black Han Sans"}.s1{background:#1c6248;color:#fff;font-family:"Jua"}
+.s2{background:var(--lamp);color:#1b2333;font-family:"Do Hyeon"}.s3{background:#9d2b2b;color:#fff;font-family:"Black Han Sans"}
+.s4{background:#5b4630;color:#fdf3dd;font-family:"Nanum Brush Script";font-size:36px!important}.s5{background:#fff;color:#1d4f8f;font-family:"Jua"}
+.ghost{outline:2px dashed var(--soft);outline-offset:5px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:36px}
+.bars{list-style:none;margin:0;padding:0}
+.bars li{padding:7px 0}
+.bars div{display:flex;justify-content:space-between;gap:12px;font-variant-numeric:tabular-nums}
+.bars i{display:block;height:10px;border-radius:3px;background:linear-gradient(var(--lamp),var(--lamp)) 0/var(--w) 100% no-repeat #2b3852}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.main-btn{background:var(--lamp);color:var(--dark);border-color:var(--lamp);font-weight:700}
+.note{color:var(--soft);font-size:14px;margin:12px 0 0;max-width:44em}
+.duel{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
+.duel>div{background:var(--wall);border-radius:8px;padding:22px 16px;text-align:center}
+.duel>div.win{box-shadow:0 0 0 3px var(--lamp)}
+.duel strong{display:block;font:400 clamp(30px,6vw,48px)/1.2 "Do Hyeon",sans-serif}
+.duel p{margin:4px 0 0}
+#rank{margin-top:56px}
+#ranklist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+#ranklist button{width:100%;display:flex;gap:8px;align-items:baseline;text-align:left;padding-inline:12px}
+#ranklist small{color:var(--soft);font-size:14px;font-variant-numeric:tabular-nums}
+#ranklist small:last-child{margin-left:auto}
+#ranklist button[aria-current]{border-color:var(--lamp);color:var(--lamp)}
+#more{margin-top:12px}
+footer{padding-block:40px;font-size:14px;color:var(--soft)}
+@media(max-width:640px){.street{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px;padding:18px 14px 22px}.street b{font-size:22px;min-height:74px;padding:8px}.s4{font-size:30px!important}.two{grid-template-columns:1fr;gap:26px}.board button{padding-inline:16px}}
