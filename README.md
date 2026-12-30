@@ -1,5 +1,7 @@
 # 내 이름 간판 찾기
 
+> [동네 성격 테스트](https://github.com/Go-Rong/dongne-test)에 합쳤습니다. 이 주소로 들어오면 새 화면으로 넘어갑니다.
+
 이름을 넣으면 그 이름이 걸린 가게가 전국에 몇 곳인지, 어떤 장사를 많이 하는지 알려 주는 웹페이지입니다.
 
 - **바로 써 보기:** https://go-rong.github.io/ganpan-name/
